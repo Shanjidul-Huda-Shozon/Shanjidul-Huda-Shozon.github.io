@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shanjidul Huda Shozon — Software Engineer</title>
+  <meta name="description" content="Shanjidul Huda Shozon — software engineer building fast, reliable, well-crafted systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cinematic intro: letterbox bars + title card -->
+  <div class="intro" aria-hidden="true">
+    <div class="bar bar-top"></div>
+    <div class="intro-card">
+      <span class="mono">// initializing</span>
+      <h2>S.H. Shozon</h2>
+    </div>
+    <div class="bar bar-bottom"></div>
+  </div>
+
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo">S<span>.</span>H<span>.</span>S</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <figure class="portrait reveal">
+        <img src="Shanjidul_Huda_Shozon.jpeg" alt="Portrait of Shanjidul Huda Shozon" width="1430" height="1600" />
+        <figcaption class="mono">Software Engineer</figcaption>
+      </figure>
+      <div class="hero-text">
+      <p class="eyebrow mono reveal"><span class="dot"></span> Available for new challenges</p>
+      <h1 class="hero-title">
+        <span class="line"><span>Shanjidul Huda</span></span>
+        <span class="line"><span><em>Shozon</em></span></span>
+      </h1>
+      <p class="hero-sub reveal">
+        Software engineer crafting <span class="typed" data-words="business automation.|reliable .NET backends.|billing &amp; approval workflows.|products people love."></span><span class="caret">|</span>
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn btn-primary magnetic">View my work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
+      </div>
+      </div>
+      <div class="scroll-hint mono">scroll<span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-label="Tech stack">
+      <div class="marquee-track">
+        <span>C#</span><span>ASP.NET MVC</span><span>.NET 6</span><span>Dapper</span><span>SQL Server</span><span>JavaScript</span><span>jQuery</span><span>Ajax</span><span>Python</span><span>Django</span><span>PHP</span><span>Laravel</span><span>MySQL</span>
+        <span>C#</span><span>ASP.NET MVC</span><span>.NET 6</span><span>Dapper</span><span>SQL Server</span><span>JavaScript</span><span>jQuery</span><span>Ajax</span><span>Python</span><span>Django</span><span>PHP</span><span>Laravel</span><span>MySQL</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="section-head reveal">
+        <span class="mono idx">01</span>
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead reveal">
+          I turn complex problems into <em>simple, dependable software.</em> I care about the details
+          most people never see — clean architecture, fast queries, readable code and systems that
+          keep running when it matters.
+        </p>
+        <div class="about-body reveal">
+          <p>
+            I'm a full-stack software engineer at Summit Communications Limited in Dhaka, Bangladesh,
+            working mainly with C#, ASP.NET MVC, Dapper and SQL Server. I build the internal tools that
+            keep a telecom business moving: approval workflows, bill and collection automation, and
+            daily backup automation. I hold a B.Sc. in Computer Science &amp; Engineering from the
+            University of Asia Pacific, where I received a Dean's Award.
+          </p>
+          <p>
+            Outside code I've led the CSE Cultural Club at UAP and volunteered at ICPC 2022. I'm also
+            comfortable with Adobe Premiere Pro, Photoshop, Illustrator and After Effects.
+          </p>
+          <div class="stats">
+            <div class="stat"><span class="num" data-count="2">0</span><span class="plus">+</span><p>Years building software</p></div>
+            <div class="stat"><span class="num" data-count="8">0</span><span class="plus">+</span><p>Projects worked on</p></div>
+            <div class="stat"><span class="num" data-count="5">0</span><span class="plus"></span><p>Semesters with merit waiver</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS: orbit of skill groups around a glowing hub (lines + pulses added by script.js) -->
+    <section id="skills" class="section skills">
+      <div class="section-head reveal">
+        <span class="mono idx">02</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-pin"><div class="skills-stage">
+      <canvas class="warp" aria-hidden="true"></canvas>
+      <div class="orbit reveal">
+        <svg class="orbit-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="ring" aria-hidden="true"></div><div class="ring front" aria-hidden="true"></div><span class="comet" aria-hidden="true"></span>
+        <div class="hub">
+          <span class="mono hub-kicker">S.H. Shozon</span>
+          <strong>full-stack</strong>
+          <span class="mono hub-sub">Engineering</span>
+        </div>
+        <ul class="nodes">
+          <li class="node t" style="--x:50%;--y:11%;--i:0"><span class="glyph">C#</span><span class="cap"><b>C# / .NET</b><small class="mono">ASP.NET MVC</small></span></li>
+          <li class="node" style="--x:29%;--y:25%;--i:1"><span class="glyph">SQL</span><span class="cap"><b>SQL Server</b><small class="mono">Dapper · T-SQL</small></span></li>
+          <li class="node" style="--x:71%;--y:25%;--i:2"><span class="glyph">JS</span><span class="cap"><b>JavaScript</b><small class="mono">jQuery · Ajax</small></span></li>
+          <li class="node" style="--x:13%;--y:50%;--i:3"><span class="glyph">Py</span><span class="cap"><b>Python</b><small class="mono">Django</small></span></li>
+          <li class="node" style="--x:87%;--y:50%;--i:4"><span class="glyph">PHP</span><span class="cap"><b>PHP</b><small class="mono">Laravel</small></span></li>
+          <li class="node" style="--x:21%;--y:77%;--i:5"><span class="glyph">&lt;/&gt;</span><span class="cap"><b>HTML &amp; CSS</b><small class="mono">Front-end</small></span></li>
+          <li class="node" style="--x:79%;--y:77%;--i:6"><span class="glyph">DB</span><span class="cap"><b>MySQL</b><small class="mono">Workbench · XAMPP</small></span></li>
+          <li class="node" style="--x:38%;--y:90%;--i:7"><span class="glyph">⚙</span><span class="cap"><b>Automation</b><small class="mono">Billing · Backups</small></span></li>
+          <li class="node" style="--x:62%;--y:90%;--i:8"><span class="glyph">Ps</span><span class="cap"><b>Adobe Suite</b><small class="mono">Ps · Ai · Pr · Ae</small></span></li>
+        </ul>
+      </div>
+      </div></div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section work">
+      <div class="section-head reveal">
+        <span class="mono idx">03</span>
+        <h2>Selected Work</h2>
+      </div>
+      <div class="projects">
+        <article class="project tilt reveal">
+          <div class="project-visual v1"><span class="mono">01</span></div>
+          <div class="project-info">
+            <h3>OPUS Support Tool</h3>
+            <p>Support tool for the OPUS platform: update and attachment management for feasibility, final plan, INC stage, underground, overhead, relocation and gateway service records, plus user disable, password reset and on-demand ad-hoc processes.</p>
+            <ul class="tags"><li>ASP.NET 6 MVC</li><li>C#</li><li>Dapper</li><li>SQL Server</li><li>jQuery</li></ul>
+          </div>
+        </article>
+        <article class="project tilt reveal">
+          <div class="project-visual v2"><span class="mono">02</span></div>
+          <div class="project-info">
+            <h3>OPUS IGS — Bill Automation</h3>
+            <p>Automatic bill generation (Excel &amp; PDF) for the billing team from OPUS data. Processed and migrated ICX, NTTN and IIG postpaid data to live, and QA-tested each postpaid flow.</p>
+            <ul class="tags"><li>ASP.NET MVC</li><li>C#</li><li>SQL Server</li></ul>
+          </div>
+        </article>
+        <article class="project tilt reveal">
+          <div class="project-visual v3"><span class="mono">03</span></div>
+          <div class="project-info">
+            <h3>OPUS BCS — Collection Automation</h3>
+            <p>Keeps client collection data up to date automatically: cheque and collection information and outstanding dues, so KAMs can follow each client's transactions.</p>
+            <ul class="tags"><li>ASP.NET MVC</li><li>C#</li><li>SQL Server</li></ul>
+          </div>
+        </article>
+        <article class="project tilt reveal">
+          <div class="project-visual v4"><span class="mono">04</span></div>
+          <div class="project-info">
+            <h3>Backup Automation</h3>
+            <p>Daily automatic backup of databases, attachments and applications to OneDrive and Google Drive.</p>
+            <ul class="tags"><li>Automation</li><li>SQL Server</li><li>Cloud storage</li></ul>
+          </div>
+        </article>
+        <article class="project tilt reveal">
+          <div class="project-visual v1"><span class="mono">05</span></div>
+          <div class="project-info">
+            <h3>RUMS — Fuel Stock Management</h3>
+            <p>Web app to manage the company's fuel stock for cars and generators, built on an MVC, 3-tier architecture.</p>
+            <ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>jQuery</li></ul>
+          </div>
+        </article>
+        <article class="project tilt reveal">
+          <div class="project-visual v2"><span class="mono">06</span></div>
+          <div class="project-info">
+            <h3>Find Your Car</h3>
+            <p>E-commerce website where users buy and sell cars.</p>
+            <ul class="tags"><li>Django</li><li>Python</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+      <div class="section-head reveal">
+        <span class="mono idx">04</span>
+        <h2>Experience</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when mono">Mar 2025 — Now</span>
+          <div><h3>Software Engineer</h3><p class="org">Summit Communications Limited · Dhaka</p>
+          <p>Building and maintaining OPUS platform tools with ASP.NET MVC, C#, Dapper and SQL Server: the OPUS Support Tool, bill automation (OPUS IGS), collection automation (OPUS BCS) and daily backup automation.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Aug 2024 — Mar 2025</span>
+          <div><h3>Software Engineer Intern</h3><p class="org">Summit Communications Limited · Dhaka</p>
+          <p>Developed and tested OPUS modules (ITC, NTTN New Link, Co-Location, Invoice Set Management) and the Key module of the Site Access Management System, and developed RUMS, a fuel stock system in Laravel.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">2019 — 2023</span>
+          <div><h3>B.Sc. in Computer Science &amp; Engineering</h3><p class="org">University of Asia Pacific</p>
+          <p>Thesis: Cervical Cancer Detection Using Machine Learning Models. One-time Dean's Award and merit waiver in five semesters. Certification: UI/UX Integration — A Design-Led Development Workshop.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">2022 — 2023</span>
+          <div><h3>Leadership &amp; Volunteering</h3><p class="org">CSE Cultural Club, UAP · ICPC 2022</p>
+          <p>Team Leader of the CSE Cultural Club, running the Fall 2022 and Spring 2023 cultural fests. Volunteered at ICPC 2022: team management, guiding foreign teams and judges, and setting up contest machines.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <p class="mono eyebrow reveal">05 — Contact</p>
+      <h2 class="contact-title reveal">Let's build something <em>remarkable.</em></h2>
+      <!-- Set your real email and profile links -->
+      <a href="mailto:shanjidul.shozon@gmail.com" class="contact-mail magnetic reveal">shanjidul.shozon@gmail.com</a>
+      <div class="socials reveal">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shanjidul-shozonn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="Shanjidul_Huda_Shozon_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Shanjidul Huda Shozon</span>
+    <span>Designed &amp; built with care</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shanjidul Huda Shozon — Resume</title>
+  <!-- Source for Shanjidul_Huda_Shozon_Resume.pdf. Re-export after edits:
+       chrome --headless --no-pdf-header-footer --print-to-pdf=Shanjidul_Huda_Shozon_Resume.pdf resume.html -->
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Calibri, Arial, sans-serif; color: #1d1d1f; font-size: 9.6pt; line-height: 1.36; background: #e9e9ec; }
+    .page { width: 210mm; height: 297mm; margin: 0 auto; background: #fff; padding: 11mm 14mm 9mm; }
+    @media print { body { background: #fff; } .page { margin: 0; } }
+
+    header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.5px solid #b8236f; padding-bottom: 3.5mm; }
+    h1 { font-size: 23pt; font-weight: 600; letter-spacing: -0.01em; line-height: 1.05; }
+    .role { font-size: 11pt; color: #b8236f; font-weight: 600; margin-top: 1mm; }
+    .contact { text-align: right; font-size: 8.8pt; color: #444; line-height: 1.55; }
+    .contact a { color: inherit; text-decoration: none; }
+
+    section { margin-top: 3.4mm; }
+    h2 { font-size: 9.2pt; text-transform: uppercase; letter-spacing: 0.14em; color: #b8236f; font-weight: 700; border-bottom: 1px solid #e3d3dc; padding-bottom: 1mm; margin-bottom: 2mm; }
+    .summary { color: #333; }
+
+    .item + .item { margin-top: 2.2mm; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+    .row h3 { font-size: 10.4pt; font-weight: 600; }
+    .row .when { font-size: 8.8pt; color: #555; white-space: nowrap; }
+    .sub { color: #555; font-size: 9pt; }
+    .sub b { color: #1d1d1f; font-weight: 600; }
+    ul { margin: 1.2mm 0 0 4.2mm; }
+    li { margin-bottom: 0.4mm; padding-left: 0.6mm; }
+    li::marker { color: #b8236f; }
+    .tech { font-size: 8.6pt; color: #666; margin-top: 0.6mm; }
+    .tech b { color: #444; font-weight: 600; }
+
+    .company { font-size: 11pt; font-weight: 700; }
+    .roles { position: relative; margin-top: 1mm; padding-left: 4.5mm; }
+    .roles::before { content: ""; position: absolute; left: 1.05mm; top: 2.2mm; bottom: 2.2mm; width: 1px; background: #d9b3c8; } /* links the two roles */
+    .role-row { position: relative; display: flex; justify-content: space-between; align-items: baseline; }
+    .role-row::before { content: ""; position: absolute; left: -4.5mm; top: 1.5mm; width: 2.2mm; height: 2.2mm; border-radius: 50%; border: 1.5px solid #b8236f; background: #fff; box-sizing: border-box; }
+    .role-row:first-child::before { background: #b8236f; }
+    .role-row h4 { font-size: 10pt; font-weight: 600; color: #b8236f; }
+    .role-row + .role-row h4 { color: #444; }
+    .role-row .dates { font-size: 8.8pt; color: #555; white-space: nowrap; }
+    .lead { margin-top: 1.2mm; color: #333; }
+    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 5mm; margin-top: 2.2mm; }
+    .proj { border-left: 2.5px solid #b8236f; padding: 0.4mm 0 0.6mm 3mm; break-inside: avoid; }
+    .proj.wide { grid-column: 1 / -1; }
+    .proj h4 { font-size: 9.8pt; font-weight: 700; }
+    .proj h4 span { font-weight: 400; color: #b8236f; font-size: 8.4pt; margin-left: 1mm; }
+    .proj .what { font-size: 8.5pt; color: #666; font-style: italic; }
+    .proj ul { margin-top: 0.6mm; }
+    .proj li { font-size: 9pt; margin-bottom: 0.2mm; }
+    .proj .tech { margin-top: 0.4mm; font-size: 8pt; }
+
+    .skills { display: grid; grid-template-columns: 34mm 1fr; row-gap: 1mm; }
+    .skills dt { font-weight: 600; }
+    .skills dd { color: #333; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>Shanjidul Huda Shozon</h1>
+        <p class="role">Software Engineer · Full-Stack .NET</p>
+      </div>
+      <div class="contact">
+        Dhaka, Bangladesh<br />
+        +880 1856-351404<br />
+        <a href="mailto:shanjidul.shozon@gmail.com">shanjidul.shozon@gmail.com</a><br />
+        <a href="https://www.linkedin.com/in/shanjidul-shozonn/">linkedin.com/in/shanjidul-shozonn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">
+        Full-stack software engineer with 2+ years developing and testing business-critical systems for a telecom
+        operator in C#, ASP.NET MVC (.NET 6), Dapper and SQL Server: approval-workflow modules, bill and collection
+        automation and backup automation, taken from development through testing to live release.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="row"><h3 class="company">Summit Communications Limited</h3><span class="when">Dhaka, Bangladesh</span></div>
+        <div class="roles">
+          <div class="role-row"><h4>Software Engineer</h4><span class="dates">Mar 2025 – Present</span></div>
+          <div class="role-row"><h4>Software Engineer Intern</h4><span class="dates">Aug 2024 – Mar 2025</span></div>
+        </div>
+        <div class="projects">
+          <div class="proj">
+            <h4>OPUS <span>Approval platform</span></h4>
+            <p class="what">Stakeholder approvals for sales, clients and services</p>
+            <ul>
+              <li>Developed and tested the <b>ITC</b>, <b>NTTN New Link</b>, <b>Co&#8209;Location</b> and <b>Invoice Set Management</b> modules.</li>
+            </ul>
+            <p class="tech">ASP.NET MVC · C# · Dapper · SQL Server · jQuery · Ajax</p>
+          </div>
+          <div class="proj">
+            <h4>OPUS Support Tool</h4>
+            <p class="what">Operations support tool for the OPUS platform</p>
+            <ul>
+              <li>Developed and tested update and attachment features for feasibility, final plan, INC stage, underground, overhead, relocation and gateway service.</li>
+              <li>Built user disable and password reset, and ad-hoc processes on demand.</li>
+            </ul>
+            <p class="tech">ASP.NET 6 MVC · C# · Dapper · SQL Server · jQuery · Ajax</p>
+          </div>
+          <div class="proj">
+            <h4>OPUS IGS <span>Bill automation</span></h4>
+            <p class="what">Auto-generates Excel/PDF bills from OPUS data</p>
+            <ul>
+              <li>Developed and tested the ICX, NTTN and IIG postpaid billing processes, then processed and migrated their data to live.</li>
+            </ul>
+            <p class="tech">ASP.NET MVC · C# · SQL Server</p>
+          </div>
+          <div class="proj">
+            <h4>OPUS BCS <span>Collection automation</span></h4>
+            <p class="what">Keeps client collection data up to date automatically</p>
+            <ul>
+              <li>Developed and tested cheque information, collection information and client due views so KAMs can track each client's transactions.</li>
+            </ul>
+            <p class="tech">ASP.NET MVC · C# · SQL Server</p>
+          </div>
+          <div class="proj">
+            <h4>Site Access Management System</h4>
+            <p class="what">Approval and access management for towers and sites</p>
+            <ul>
+              <li>Developed and tested the <b>Key</b> module; delivered features and changes requested by users.</li>
+            </ul>
+            <p class="tech">ASP.NET MVC · C# · SQL Server</p>
+          </div>
+          <div class="proj">
+            <h4>RUMS <span>Fuel stock management</span></h4>
+            <p class="what">Tracks fuel stock for company vehicles and generators</p>
+            <ul>
+              <li>Developed and tested the full application on an MVC, 3-tier architecture.</li>
+            </ul>
+            <p class="tech">Laravel · PHP · MySQL · JavaScript · jQuery · Ajax</p>
+          </div>
+          <div class="proj wide">
+            <h4>Backup Automation</h4>
+            <ul>
+              <li>Developed and tested automated daily backups of databases, attachments and applications to OneDrive and Google Drive.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects &amp; Research</h2>
+      <div class="item">
+        <div class="row"><h3>Cervical Cancer Detection Using Machine Learning Models</h3><span class="when">Undergraduate thesis</span></div>
+        <p class="sub">Supervised by Molla Rashied Hussein; co-supervised by Md. Akhtaruzzaman Adnan (Assistant Professors, CSE, UAP).</p>
+      </div>
+      <div class="item">
+        <div class="row"><h3>Find Your Car</h3><span class="when">Django · Python · HTML/CSS/JS</span></div>
+        <p class="sub">Developed and tested a full-stack e-commerce website where users buy and sell cars.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>C#, SQL, JavaScript, Python, PHP, Java, C, HTML, CSS</dd>
+        <dt>Frameworks &amp; DB</dt><dd>ASP.NET MVC (.NET 6), Dapper, jQuery, Ajax, Django, Laravel · SQL Server, MySQL</dd>
+        <dt>Practices</dt><dd>Feature development, manual/functional testing, data migration, MVC 3-tier architecture</dd>
+        <dt>Tools &amp; design</dt><dd>Visual Studio, VS Code, SSMS, TOAD, MySQL Workbench · Photoshop, Illustrator, Premiere Pro</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Education &amp; Activities</h2>
+      <div class="item">
+        <div class="row"><h3>B.Sc. in Computer Science &amp; Engineering, University of Asia Pacific</h3><span class="when">Aug 2019 – Dec 2023</span></div>
+        <p class="sub">One-time Dean's Award · Merit-based tuition waiver in five semesters · UI/UX Integration Workshop certificate</p>
+      </div>
+      <div class="item">
+        <p class="sub"><b>Team Leader, CSE Cultural Club (UAP)</b> — ran club management and the Fall 2022 and Spring 2023 CSE Cultural Fests.
+        <b>Volunteer, ICPC 2022</b> — team management, guiding foreign teams and judges, setting up contest computers.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
